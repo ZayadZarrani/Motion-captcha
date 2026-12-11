@@ -6,9 +6,22 @@ answer through the API. The challenge is text drawn with moving black dots: ever
 single frame is random noise, so a screenshot shows nothing, while a person reads the
 word at once.
 
+![How Motion CAPTCHA works: one frame is noise, the letters appear only in motion, and the website checks a one-time token with its secret key](assets/how-it-works.png)
+
+## How it works in short
+
+1. **One frame is noise.** Dots inside the letters and dots outside are equally dense,
+   so a screenshot shows nothing. AI agents that read screenshots fail.
+2. **Motion shows the word.** Letter dots move one way, background dots the other.
+   The human eye groups dots that move together and reads the word.
+3. **The server decides.** The visitor's answer is checked by the API, which gives a
+   one-time token. The website's own server checks that token with its secret key
+   before accepting the form.
+
 ## This repository holds no code
 
-Every file here is Markdown. The folder tree is the real tree of the project, and each
+Every file here is Markdown, apart from the explanatory images in `assets/`. The
+folder tree is the real tree of the project, and each
 file is named after the source file it stands for, with `.md` added
 (`crates/api/src/token.rs.md` describes `token.rs`). Each file explains in plain words
 what the real file must contain and do. No PHP, no Rust, no JavaScript, no SQL is
@@ -58,7 +71,8 @@ motion-captcha/
 ├── vendor/                 third-party libraries and why each is used
 ├── docs/                   API, integration, security, self-hosting
 ├── tests/                  what every build must pass
-└── deploy/                 container and reverse proxy
+├── deploy/                 container and reverse proxy
+└── assets/                 images used in the docs
 ```
 
 ## Honest status
