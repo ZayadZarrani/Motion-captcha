@@ -6,6 +6,8 @@ answer through the API. The challenge is text drawn with moving black dots: ever
 single frame is random noise, so a screenshot shows nothing, while a person reads the
 word at once.
 
+![Example: a sign-up form with the Motion CAPTCHA widget. In motion a person reads UN4A; a screenshot of one frame shows only noise](assets/widget-demo.gif)
+
 ![How Motion CAPTCHA works: one frame is noise, the letters appear only in motion, and the website checks a one-time token with its secret key](assets/how-it-works.png)
 
 ## How it works in short
