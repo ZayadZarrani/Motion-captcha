@@ -3,19 +3,25 @@
 A bot-protection platform. A website takes an API key from the platform, places the
 Motion CAPTCHA widget where it would place reCAPTCHA or Turnstile, and checks each
 answer through the API. The challenge is text drawn with moving black dots: every
-single frame is random noise, so a screenshot shows nothing, while a person reads the
-word at once.
+single frame is random noise, so a screenshot shows nothing, while a person who
+watches the motion for a moment can make out the word.
 
-![Example: a sign-up form with the Motion CAPTCHA widget. In motion a person reads UN4A; a screenshot of one frame shows only noise](assets/widget-demo.gif)
+![Example: a sign-up form with the Motion CAPTCHA widget. In motion a person can make out UN4A; a screenshot of one frame shows only noise](assets/widget-demo.gif)
 
 ![How Motion CAPTCHA works: one frame is noise, the letters appear only in motion, and the website checks a one-time token with its secret key](assets/how-it-works.png)
+
+> **These pictures are only an approximation.** In the real widget every dot is the same
+> black and the same size, inside the letters and outside them. A single frame is pure
+> noise. The word is not drawn anywhere: it shows only as a faint shape while the dots
+> move, so reading it takes a moment of watching. It is not as easy as a still picture
+> suggests, and the GIF above is the closest to what you would see on screen.
 
 ## How it works in short
 
 1. **One frame is noise.** Dots inside the letters and dots outside are equally dense,
    so a screenshot shows nothing. AI agents that read screenshots fail.
 2. **Motion shows the word.** Letter dots move one way, background dots the other.
-   The human eye groups dots that move together and reads the word.
+   The human eye groups dots that move together and, after a moment, makes out the word.
 3. **The server decides.** The visitor's answer is checked by the API, which gives a
    one-time token. The website's own server checks that token with its secret key
    before accepting the form.
