@@ -85,9 +85,10 @@ motion-captcha/
   the letters by comparing frames. The platform adds server-side layers for that
   reason ([docs/SECURITY.md](docs/SECURITY.md)).
 
-## Author
+## Developer
 
-Zayad Zaraani (زياد زرعاني), for REDPASS GROUP.
+Designed and built by **Zayad Zaraani** (زياد زرعاني), for REDPASS GROUP.
+Instagram: [@Zayadiz](https://instagram.com/Zayadiz)
 
 ## License
 
