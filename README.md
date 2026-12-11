@@ -8,7 +8,7 @@ word at once.
 
 ![How Motion CAPTCHA works: one frame is noise, the letters appear only in motion, and the website checks a one-time token with its secret key](assets/how-it-works.png)
 
-![Example: a sign-up form with the Motion CAPTCHA widget. In motion a person reads UN4A; a screenshot of one frame shows only noise](assets/widget-demo.gif)
+![Example: a sign-up form with the Motion CAPTCHA widget. In motion a person reads UN4A; a screenshot of one frame shows only noise](assets/signup-demo-v2.gif)
 
 ## How it works in short
 
